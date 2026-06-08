@@ -1,8 +1,6 @@
-# TCA Pipeline - Hotel Frontdesk prediction 
+# Hotel Front Desk Load Forecasting Pipeline
 
 [![Powered by Kedro](https://img.shields.io/badge/powered_by-kedro-ffc900?logo=kedro)](https://kedro.org)
-
-# Hotel Front Desk Load Forecasting Pipeline
 
 ## Overview
 
