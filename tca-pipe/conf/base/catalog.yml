@@ -1,0 +1,60 @@
+# Here you can define all your datasets by using simple YAML syntax.
+#
+# Documentation for this file format can be found in "The Data Catalog"
+# Link: https://docs.kedro.org/en/stable/catalog-data/introduction/#data-catalog
+
+hothsp:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/01_raw/hothsp.parquet
+
+clean_ops_data:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/03_primary/clean_ops_data.parquet
+
+expected_flow:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/04_feature/expected_flow.csv
+
+actual_flow:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/04_feature/actual_flow.csv
+
+hourly_flow:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/04_feature/hourly_flow.csv
+
+cluster_feature:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/04_feature/cluster_feature.csv
+
+model_input_base:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/05_model_input/model_input_base.parquet
+
+model_input_features_base:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/05_model_input/model_input_features_base.parquet
+
+sarima_predictions:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/04_feature/sarima_predictions.csv
+
+sarima_residuals:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/04_feature/sarima_residuals.parquet
+
+residual_features:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/04_feature/residual_features.parquet
+
+lightgbm_input_table:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/05_model_input/lightgbm_input_table.parquet
+
+lightgbm_predictions:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/07_model_output/lightgbm_predictions.parquet
+
+final_predictions:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/07_model_output/final_predictions.parquet

@@ -1,0 +1,26 @@
+cleaning:
+  cutoff_hour: 20
+  random_seed: 42
+
+flow:
+  start_date: "20220101"
+  end_date: "20251231"
+
+clustering:
+  cut_height: 0.7
+
+sarima:
+  train_start_date: "2022-01-01"
+  train_end_date: "2024-12-31 23:00:00"
+  prediction_end_date: "2025-12-31 23:00:00"
+
+lightgbm:
+  train_end_date: "2024-12-31 23:00:00"
+  prediction_start_date: "2025-01-01"
+  prediction_end_date: "2025-12-31 23:00:00"
+
+models:
+  retrain: false
+
+  sarima_model_path: "data/06_models/sarima_model.pkl"
+  lightgbm_model_path: "data/06_models/lightgbm_model.pkl"
